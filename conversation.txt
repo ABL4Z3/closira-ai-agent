@@ -1,0 +1,32 @@
+(myenv) PS C:\Users\Lenovo\Downloads\closira_ai_agent_v2> python .\app.py
+Customer: hello
+AI: Hello. How can I assist you today?
+Customer: can u tell me about you company
+AI: Our company is Bloom Aesthetics Clinic. We are open from Monday to Saturday, and our hours of operation are from 9AM to 7PM.
+Customer: what is its timing
+AI: Its timing is Monday-Saturday 9AM-7PM.
+Customer: 
+AI: ESCALATE
+Customer: can u tell me how u do work
+AI: At Bloom Aesthetics Clinic, our working hours are from Monday to Saturday, 9AM to 7PM.
+Customer: i am angry now and wanna talk to you manager
+AI: Escalating to human: angry
+
+Conversation Summary
+**Intent**: 
+- The customer's intent is to gather information about the company, specifically its hours of operation and working hours.
+
+**Details**:
+- The customer asked about the company, its timing, and how it works.
+- The AI provided the company's name, hours of operation, and working hours.
+- There is an empty customer message, which may indicate a technical issue or a miscommunication.
+
+**SOP Gaps**:
+- The AI did not provide a clear and concise response to the customer's question about how the company works.
+- The AI repeated the same information multiple times, which may be seen as redundant and unhelpful.
+- There is no escalation process in place to handle technical issues or miscommunications.
+
+**Next Action**:
+- Review and refine the AI's response to provide a clear and concise explanation of how the company works.
+- Implement a more efficient escalation process to handle technical issues or miscommunications.
+- Consider adding more context or examples to the AI's response to better address the customer's questions.
