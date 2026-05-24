@@ -1,1 +1,0 @@
-Uses strict SOP grounding, deterministic prompting, escalation on uncertainty, and low-temperature inference.
